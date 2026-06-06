@@ -1,0 +1,11 @@
+# Secrets — never commit
+.env
+
+# Runtime data — the capture log is local, not part of the repo
+captures.jsonl
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
